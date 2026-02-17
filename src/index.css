@@ -1,0 +1,6 @@
+@import "tailwindcss";
+html,
+css,
+#root {
+  @apply h-full bg-black;
+}
